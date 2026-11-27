@@ -1,0 +1,33 @@
+{
+  "id": "kroki",
+  "recipe": "kroki-v1",
+  "version": "0.37.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-kroki#readme",
+  "official": "https://kroki.io/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Kroki",
+      "auth": "Yuzutech and Kroki contributors",
+      "descript": "Render diagrams from text with the standalone Kroki HTTP gateway.",
+      "important": "Uses NAS loopback port 19231. The standalone gateway runs in secure mode.",
+      "release_note": "First TOS release with the built-in diagram engines and a Graphviz example."
+    },
+    "zh-cn": {
+      "name": "Kroki",
+      "auth": "Yuzutech 与 Kroki 贡献者",
+      "descript": "使用独立 Kroki HTTP 网关将文本渲染为图表。",
+      "important": "使用 NAS 本机回环端口 19231。独立网关以 secure 模式运行。",
+      "release_note": "首次发布 TOS 版本，提供内置图表引擎和 Graphviz 示例。"
+    },
+    "zh-hk": {
+      "name": "Kroki",
+      "auth": "Yuzutech 與 Kroki 貢獻者",
+      "descript": "使用獨立 Kroki HTTP 閘道將文字轉換為圖表。",
+      "important": "使用 NAS 本機迴環連接埠 19231。獨立閘道以 secure 模式執行。",
+      "release_note": "首次發佈 TOS 版本，提供內置圖表引擎與 Graphviz 範例。"
+    }
+  }
+}
